@@ -39,24 +39,36 @@ I’m a **results-driven SOC Analyst-in-the-making** with a strong passion for *
 
 ---
 
-
 ## 🛠️ Key Areas of Expertise
 
+<table>
+  <tr>
+    <th>🛡️ Security Operations</th>
+    <th>📡 Networking</th>
+    <th>🧰 Tools & Frameworks</th>
+  </tr>
+  <tr>
+    <td>SIEM (Splunk, QRadar, ELK)</td>
+    <td>TCP/IP, DNS, HTTP/S</td>
+    <td>MITRE ATT&CK, NIST</td>
+  </tr>
+  <tr>
+    <td>Log Analysis & Alert Triage</td>
+    <td>Wireshark Traffic Analysis</td>
+    <td>Snort, VirusTotal</td>
+  </tr>
+  <tr>
+    <td>Threat Detection</td>
+    <td>Incident Response</td>
+    <td>Burp Suite, PhishTool</td>
+  </tr>
+  <tr>
+    <td>Email Phishing Analysis</td>
+    <td>Network Forensics</td>
+    <td>Bash Scripting</td>
+  </tr>
+</table>
 
-| 🛡️ Security Operations | 📡 Networking | 🧰 Tools & Frameworks |
-
-|------------------------|--------------|-----------------------|
-
-| SIEM (Splunk, QRadar, ELK) | TCP/IP, DNS, HTTP/S | MITRE ATT&CK, NIST |
-
-| Log Analysis & Alert Triage | Wireshark Traffic Analysis | Snort, VirusTotal |
-
-| Threat Detection | Incident Response | Burp Suite, PhishTool |
-
-| Email Phishing Analysis | Network Forensics | Bash Scripting |
-
-
----
 
 
 ## 🚀 Featured Projects
