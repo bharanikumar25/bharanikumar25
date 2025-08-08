@@ -4,16 +4,23 @@
 
 
 <p align="center">
+  <a href="mailto:bharanikumarsb@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail" />
+  </a>&nbsp;&nbsp;
 
-  <a href="mailto:bharanikumarsb@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail" /></a>
+  <a href="https://www.linkedin.com/in/bharanikumar-s">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>&nbsp;&nbsp;
 
-  <a href="https://www.linkedin.com/in/bharanikumar-s"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://tryhackme.com/p/BHARANIKUMAR.S">
+    <img src="https://img.shields.io/badge/TryHackMe-Top%202%25-green?style=for-the-badge&logo=tryhackme" />
+  </a>&nbsp;&nbsp;
 
-  <a href="https://tryhackme.com/p/BHARANIKUMAR.S"><img src="https://img.shields.io/badge/TryHackMe-Top%202%25-green?style=for-the-badge&logo=tryhackme" /></a>
-
-  <a href="https://github.com/bharanikumar25"><img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" /></a>
-
+  <a href="https://github.com/bharanikumar25">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
+
 
 
 ---
